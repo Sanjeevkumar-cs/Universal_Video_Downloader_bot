@@ -26,3 +26,5 @@ Before running this bot, ensure you have the following installed:
 git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
 cd YOUR_REPO_NAME
 ```
+⚠️ Disclaimer
+This bot is created for educational purposes. Please respect the copyright and terms of service of the platforms you are extracting links from. Direct URLs extracted by this bot are temporary and will typically expire within a few hours.
